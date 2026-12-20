@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Behren Signs | Custom Sign Shop in Rimbey, AB</title>
+<meta name="description" content="Behren Signs, a local sign shop serving Rimbey and Central Alberta. Call (403) 704-4233 or request a quote online.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<style>
+:root{--ink:#111418;--ink2:#1a1f26;--ink3:#232a33;--yellow:#f5b800;--yellow2:#ffd23f;--red:#c8102e;--paper:#f6f5f1;--text:#1a1d21;--muted:#5b6470;--light:#f3f4f6;--muted-d:#aab3bd;--line:#e3e1da}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+img{height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,92%);margin:0 auto}
+.demo-bar{background:var(--yellow);color:var(--ink);font-size:.82rem;font-weight:600;text-align:center;padding:.4rem .6rem}
+.demo-bar a{color:var(--ink)}
+header.site{position:sticky;top:0;z-index:20;background:rgba(17,20,24,.96);backdrop-filter:blur(8px);border-bottom:3px solid var(--yellow)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem 0}
+.brand img{height:54px;width:auto}
+.nav nav{display:flex;gap:1.4rem;align-items:center}
+.nav nav a{color:#fff;text-decoration:none;font-weight:600;font-size:.95rem}
+.nav nav a:hover{color:var(--yellow2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.85rem 1.4rem;border-radius:8px;font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem;font-family:inherit;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--yellow);color:var(--ink);box-shadow:0 4px 0 #b88700}
+.btn-primary:hover{background:var(--yellow2)}
+.btn-outline{border-color:#fff;color:#fff}
+.btn-outline:hover{background:rgba(255,255,255,.1)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-sm{padding:.5rem 1rem;font-size:.9rem;box-shadow:0 3px 0 #b88700}
+.hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 38px,rgba(245,184,0,.05) 38px 44px)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4.2rem 0 4.6rem}
+.eyebrow{display:inline-block;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.76rem;color:var(--ink);background:var(--yellow);padding:.3rem .75rem;border-radius:4px;margin-bottom:1.1rem}
+h1{font-size:clamp(2.2rem,5.2vw,3.7rem);line-height:1.05;margin:0 0 1rem;font-weight:900;letter-spacing:-.01em;text-transform:uppercase}
+h1 span{color:var(--yellow)}
+.lead{font-size:1.15rem;max-width:36rem;margin:0 0 1.7rem;color:#d7dce2}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-art{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.5);border:2px solid rgba(245,184,0,.35)}
+.strip{background:var(--yellow);color:var(--ink)}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 2rem;padding:.9rem 0;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:.9rem}
+section{padding:4.2rem 0}
+.alt{background:var(--paper)}
+.dark{background:var(--ink2);color:#fff}
+h2{font-size:clamp(1.7rem,3.5vw,2.4rem);margin:0 0 .6rem;line-height:1.15;font-weight:900;text-transform:uppercase;letter-spacing:-.005em}
+h2 em{font-style:normal;color:#b88700}
+.dark h2 em{color:var(--yellow)}
+.sub{color:var(--muted);max-width:44rem;margin:0 0 2.2rem}
+.dark .sub{color:var(--muted-d)}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{background:#fff;border:1px solid var(--line);border-top:5px solid var(--yellow);border-radius:12px;padding:1.5rem;box-shadow:0 6px 18px rgba(17,20,24,.05);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(17,20,24,.1)}
+.card h3{margin:.9rem 0 .4rem;font-size:1.15rem;font-weight:800}
+.card p{margin:0;color:var(--muted);font-size:.96rem}
+.icon{width:50px;height:50px;border-radius:10px;background:var(--ink);display:grid;place-items:center}
+.icon svg{width:28px;height:28px;fill:none;stroke:var(--yellow);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.demo-note{margin-top:1.6rem;font-size:.85rem;color:var(--muted);border-left:3px solid var(--yellow);padding-left:.8rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:s}
+.step{background:var(--ink3);border-radius:12px;padding:1.5rem;border:1px solid rgba(255,255,255,.08)}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--yellow);color:var(--ink);font-weight:900;font-size:1.2rem;margin-bottom:.9rem}
+.step h3{margin:0 0 .3rem;font-size:1.1rem}
+.step p{margin:0;color:var(--muted-d)}
+.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.towns{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0;margin:0}
+.towns li{background:#fff;border:2px solid var(--ink);border-radius:999px;padding:.4rem 1rem;font-weight:700}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:2rem;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.6rem;box-shadow:0 6px 18px rgba(17,20,24,.05)}
+.info p{margin:.4rem 0}
+.info strong{display:inline-block;min-width:4.5rem}
+.big-phone{display:inline-block;font-size:1.6rem;font-weight:900;text-decoration:none;margin:.3rem 0 .6rem}
+.map{border:0;width:100%;height:280px;border-radius:12px;margin-top:1rem}
+form label{display:block;font-weight:700;font-size:.9rem;margin:.8rem 0 .3rem}
+form input,form select,form textarea{width:100%;padding:.75rem .85rem;border-radius:8px;border:1px solid #c9c7c0;background:#fff;color:var(--text);font:inherit}
+form input:focus,form select:focus,form textarea:focus{outline:3px solid var(--yellow);border-color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
+.hp{position:absolute;left:-9999px}
+.form-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.1rem}
+.form-note{font-size:.84rem;color:var(--muted);margin-top:.9rem}
+.success{display:none;margin-top:1rem;padding:.9rem 1rem;border-radius:8px;background:#fff8dc;border:1px solid var(--yellow)}
+footer{background:var(--ink);color:var(--muted-d);padding:2.2rem 0;font-size:.92rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;align-items:center}
+footer img{height:48px}
+footer a{color:#fff}
+.credit{text-align:center;font-size:.8rem;margin-top:1.4rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.1)}
+.callbar{display:none}
+@media (max-width:900px){
+ .hero-grid,.area-grid,.contact-grid{grid-template-columns:1fr}
+ .services,.steps{grid-template-columns:repeat(2,1fr)}
+ .nav nav a:not(.btn){display:none}
+}
+@media (max-width:600px){
+ .services,.steps,.two{grid-template-columns:1fr}
+ .hero-grid{padding:2.6rem 0 3rem}
+ .brand img{height:44px}
+ .nav .btn{padding:.45rem .8rem;font-size:.82rem}
+ body{padding-bottom:66px}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:.5rem;padding:.5rem .6rem;background:rgba(17,20,24,.97);border-top:3px solid var(--yellow)}
+ .callbar .btn{flex:1;padding:.7rem}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">Demo preview for Behren Signs &middot; Demo site prepared by BuiltRight Web &middot; <a href="mailto:builtrightweb25@gmail.com">builtrightweb25@gmail.com</a></div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Behren Signs home"><img src="./assets/logo.svg" alt="Behren Signs" width="300" height="72"></a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#process">How It Works</a>
+      <a href="#area">Service Area</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-primary btn-sm" href="tel:+14037044233">Call (403) 704-4233</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Rimbey, Alberta &middot; Local Sign Shop</span>
+      <h1>Signs that get your <span>business noticed</span></h1>
+      <p class="lead">Behren Signs is a local sign maker serving Rimbey and Central Alberta. Tell us what you need and we'll help you put your name where people will see it.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="tel:+14037044233">Call (403) 704-4233</a>
+        <a class="btn btn-outline" href="#quote">Request a Quote</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="./assets/hero-sign.svg" alt="Illustration of a custom storefront sign, banner, truck lettering and yard sign" width="640" height="480" fetchpriority="high">
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <span>&#9733; Local Sign Maker</span>
+    <span>&#9733; Rimbey &amp; District Chamber Member</span>
+    <span>&#9733; Serving Central Alberta</span>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Sign services <em>for every job</em></h2>
+    <p class="sub">From a storefront sign to lettering on your work truck, here are the kinds of projects a local sign shop can take on. Each one can be sized, designed and finished to suit your business.</p>
+    <div class="services">
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v11H4z"/><path d="M12 15v5M8 20h8M7 8h10M7 11h6"/></svg></div><h3>Business &amp; Storefront Signs</h3><p>Exterior and interior signs that show off your business name, logo and hours.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 16V11l2-5h10l3 5h3v5"/><circle cx="7" cy="16.5" r="2"/><circle cx="17" cy="16.5" r="2"/><path d="M6 9h8"/></svg></div><h3>Vehicle Lettering &amp; Decals</h3><p>Door lettering, logos and decals for trucks, vans, trailers and service vehicles.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="15" rx="1"/><path d="M4 18l4 3 4-3 4 3 4-3M8 8h8M8 12h5"/></svg></div><h3>Banners</h3><p>Vinyl banners for grand openings, events, sales, job sites and community functions.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3 3 7v5c0 5 3.8 8 9 9 5.2-1 9-4 9-9V7z"/><path d="M8 11h8M8 14h5"/></svg></div><h3>Safety &amp; Site Signs</h3><p>Directional, warning, lease road and site identification signs for shops, yards and worksites.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M12 16v5M7 9h10"/></svg></div><h3>Yard, Farm &amp; Property Signs</h3><p>Entrance signs, rural address and acreage signs, and real estate or event yard signs.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></svg></div><h3>Window &amp; Wall Graphics</h3><p>Window lettering, logos and wall graphics that make your space look professional.</p></div>
+    </div>
+    <p class="demo-note">Demo note: these service categories are examples for this preview and can be changed to match exactly what Behren Signs offers.</p>
+  </div>
+</section>
+
+<section id="process" class="dark">
+  <div class="wrap">
+    <h2>How it <em>works</em></h2>
+    <p class="sub">Getting a sign made should be simple. Here's how a typical project goes.</p>
+    <div class="steps">
+      <div class="step"><h3>Tell us what you need</h3><p>Call or send a quote request with the size, location and any logo or artwork you have.</p></div>
+      <div class="step"><h3>Get a quote &amp; design</h3><p>We'll talk through options, materials and layout so the sign fits your space and budget.</p></div>
+      <div class="step"><h3>Made &amp; ready to go</h3><p>Your sign is produced and ready for pickup or installation, as arranged with you.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap area-grid">
+    <div>
+      <h2>Serving <em>Central Alberta</em></h2>
+      <p class="sub" style="margin-bottom:0">Based in the Rimbey area, Behren Signs is close to businesses, farms and contractors across the region. If you're outside these towns, just ask.</p>
+    </div>
+    <ul class="towns" aria-label="Service area towns">
+      <li>Rimbey</li><li>Bentley</li><li>Ponoka</li><li>Rocky Mountain House</li><li>Bluffton</li><li>Gull Lake</li><li>Sylvan Lake</li><li>Central Alberta</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap">
+    <h2>Get in <em>touch</em></h2>
+    <p class="sub">Call for the fastest answer, or send a quote request and we'll get back to you.</p>
+    <div class="contact-grid">
+      <div class="panel info">
+        <h3 style="margin-top:0">Behren Signs</h3>
+        <p><strong>Phone:</strong> <a class="big-phone" href="tel:+14037044233">(403) 704-4233</a></p>
+        <p><strong>Email:</strong> <a href="mailto:behrensigns@gmail.com">behrensigns@gmail.com</a></p>
+        <p><strong>Area:</strong> Rimbey, Alberta &amp; Central Alberta</p>
+        <p><strong>Hours:</strong> Please call for current hours.</p>
+        <a class="btn btn-dark btn-sm" style="margin-top:.6rem" href="https://www.google.com/maps/search/?api=1&amp;query=Rimbey%2C+Alberta" target="_blank" rel="noopener">Open in Google Maps</a>
+        <iframe class="map" title="Map of Rimbey, Alberta" src="https://www.google.com/maps?q=Rimbey,+Alberta&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+
+      <div class="panel" id="quote">
+        <h3 style="margin-top:0">Request a quote</h3>
+        <form id="quoteForm" novalidate>
+          <div class="hp" aria-hidden="true"><label for="website">Leave blank</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+          <div class="two">
+            <div><label for="name">Name *</label><input id="name" name="name" autocomplete="name" required></div>
+            <div><label for="phone">Phone *</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="two">
+            <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
+            <div><label for="town">Town</label><input id="town" name="town" placeholder="e.g. Rimbey"></div>
+          </div>
+          <label for="service">What do you need?</label>
+          <select id="service" name="service">
+            <option>Business / storefront sign</option>
+            <option>Vehicle lettering / decals</option>
+            <option>Banner</option>
+            <option>Safety / site signs</option>
+            <option>Yard / farm / property sign</option>
+            <option>Window / wall graphics</option>
+            <option>Other</option>
+          </select>
+          <label for="details">Project details</label>
+          <textarea id="details" name="details" rows="4" placeholder="Size, quantity, where it will go, timeline..."></textarea>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Send Quote Request</button>
+            <button class="btn btn-dark" type="button" id="mailBtn">Send by Email Instead</button>
+          </div>
+          <p class="form-note">Prefer to talk? Call <a href="tel:+14037044233">(403) 704-4233</a> or email <a href="mailto:behrensigns@gmail.com">behrensigns@gmail.com</a>.</p>
+          <div class="success" id="formMsg" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <img src="./assets/logo.svg" alt="Behren Signs" width="300" height="72" loading="lazy">
+    <div>&copy; <span id="yr">2026</span> Behren Signs &middot; Rimbey, AB &middot; <a href="tel:+14037044233">(403) 704-4233</a> &middot; <a href="mailto:behrensigns@gmail.com">behrensigns@gmail.com</a></div>
+  </div>
+  <div class="wrap credit">Demo site prepared by BuiltRight Web &middot; <a href="mailto:builtrightweb25@gmail.com">builtrightweb25@gmail.com</a></div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-primary" href="tel:+14037044233">Call Now</a>
+  <a class="btn btn-dark" style="border-color:#fff" href="#quote">Get a Quote</a>
+</div>
+
+<script>
+(function(){
+  var form=document.getElementById('quoteForm');
+  var msg=document.getElementById('formMsg');
+  var yr=document.getElementById('yr');
+  if(yr){yr.textContent=new Date().getFullYear();}
+  function val(id){var el=document.getElementById(id);return el?el.value.trim():'';}
+  function show(text){msg.textContent=text;msg.style.display='block';}
+  function mailto(){
+    var subject='Quote request from '+(val('name')||'website visitor');
+    var body='Name: '+val('name')+'\nPhone: '+val('phone')+'\nEmail: '+val('email')+'\nTown: '+val('town')+'\nService: '+val('service')+'\n\nDetails:\n'+val('details');
+    window.location.href='mailto:behrensigns@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  }
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!val('name')||!val('phone')){show('Please add your name and phone number so we can get back to you.');return;}
+    show('Thanks, '+val('name')+'! This is a demo preview, so nothing was sent. To reach Behren Signs directly, call (403) 704-4233 or use "Send by Email Instead".');
+  });
+  document.getElementById('mailBtn').addEventListener('click',mailto);
+})();
+<\/script>
+</body>
+</html>
